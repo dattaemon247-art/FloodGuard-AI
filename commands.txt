@@ -1,0 +1,8 @@
+for alembic
+    pip install alembic
+    alembic init migrations --> this will create migrations and alembic.ini
+
+    alembic revision --autogenerate -m "add user_id to predictions"
+
+    alembic upgrade head
+
